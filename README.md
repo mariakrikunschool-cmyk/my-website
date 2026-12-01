@@ -276,21 +276,7 @@ img {
     transform: translateY(-1px);
 }
 
-/* Планшети та менші екрани */
-@media (max-width: 900px) {
-    .second-section {
-        flex-direction: column;
-        text-align: center;
-        padding: 70px 20px;
-        gap: 30px;
-    }
 
-    .second-section-info {
-        max-width: 100%;
-    }
-}
-
-/* Смартфони */
 @media (max-width: 600px) {
     .section-main {
         padding: 36px 16px;
